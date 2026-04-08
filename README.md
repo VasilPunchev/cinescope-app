@@ -1,16 +1,79 @@
-# React + Vite
+# 🎬 CineScope
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+CineScope is a React movie app where users can browse movies, view details, and build a personal favorites list.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Home page
+* Movies catalog
+* Movie details page
+* Favorites page
+* React Router navigation
+* Reusable MovieCard component
+* Local movie data for the initial version
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* Vite
+* React Router DOM
+* CSS
 
-## Expanding the ESLint configuration
+## 📁 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+  components/
+    MovieCard/
+    NavBar/
+  data/
+    movies.js
+  pages/
+    Home/
+    Movies/
+    Favorites/
+    Details/
+  App.jsx
+  main.jsx
+```
+
+## 🚀 Getting Started
+
+1. Install dependencies
+
+```bash
+npm install
+```
+
+2. Start the development server
+
+```bash
+npm run dev
+```
+
+3. Open in browser
+
+```text
+http://localhost:5173
+```
+
+## 📌 Current Version
+
+This is the first version of CineScope, built with:
+
+* static local movie data
+* basic routing
+* movie cards
+* details page layout
+
+## 🔮 Next Steps
+
+* Add favorites functionality with localStorage
+* Improve UI styling
+* Add real movie API
+* Add search
+* Add loading and error states
+
+## 👨‍💻 Author
+
+Vasil Punchev
