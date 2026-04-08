@@ -1,0 +1,15 @@
+.details {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  color: white;
+}
+
+.details img {
+  width: 300px;
+  border-radius: 10px;
+}
+
+.details__content {
+  max-width: 600px;
+}
